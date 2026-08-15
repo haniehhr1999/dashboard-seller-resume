@@ -1,36 +1,135 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏪 بازار عمده | B2B Wholesale Marketplace
 
-## Getting Started
+یک پلتفرم تحت وب برای ارتباط مستقیم **خریداران و فروشندگان عمده**، مدیریت محصولات، ثبت درخواست خرید، ارسال پیشنهاد قیمت، مذاکره و مدیریت معاملات B2B.
 
-First, run the development server:
+این پروژه با هدف ایجاد یک بازار آنلاین ساختاریافته برای کسب‌وکارهای عمده‌فروشی طراحی شده است تا فروشندگان بتوانند محصولات و ظرفیت فروش خود را معرفی کنند و خریداران نیز بتوانند نیازهای خرید خود را ثبت کرده و از فروشندگان مختلف پیشنهاد دریافت کنند.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+# 📌 درباره پروژه
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+در بسیاری از معاملات عمده، فرآیند پیدا کردن تامین‌کننده، استعلام قیمت، مذاکره، ثبت سفارش و پیگیری مشتری همچنان از طریق تماس تلفنی، شبکه‌های اجتماعی و پیام‌رسان‌ها انجام می‌شود.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+هدف این پروژه ایجاد یک فضای یکپارچه برای مدیریت این فرآیند است.
 
-## Learn More
+در این سیستم:
 
-To learn more about Next.js, take a look at the following resources:
+- فروشنده می‌تواند فروشگاه اختصاصی ایجاد کند.
+- محصولات خود را ثبت و مدیریت کند.
+- برای محصولات آگهی فروش ایجاد کند.
+- درخواست‌های خرید مرتبط را مشاهده کند.
+- برای خریداران پیشنهاد قیمت ارسال کند.
+- مذاکرات و پیام‌ها را مدیریت کند.
+- معاملات خود را پیگیری کند.
+- مشتریان خود را در قالب CRM مدیریت کند.
+- گزارش و تحلیل عملکرد فروش را مشاهده کند.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+از طرف دیگر، خریداران نیز می‌توانند:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- محصولات مختلف را جستجو کنند.
+- فروشندگان را بررسی کنند.
+- درخواست خرید ثبت کنند.
+- چند پیشنهاد قیمت دریافت کنند.
+- پیشنهادها را مقایسه کنند.
+- با فروشنده مذاکره کنند.
+- معاملات خود را مدیریت کنند.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+# 🎯 هدف پروژه
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+هدف اصلی، تبدیل فرآیند سنتی خرید و فروش عمده به یک فرآیند:
+
+- سریع‌تر
+- شفاف‌تر
+- قابل مدیریت‌تر
+- داده‌محور
+- قابل اعتمادتر
+
+است.
+
+در نسخه‌های آینده، سامانه می‌تواند به یک پلتفرم کامل **Deal Making Platform** برای معاملات B2B تبدیل شود.
+
+---
+
+# 👥 انواع کاربران
+
+در سیستم سه نقش اصلی در نظر گرفته شده است.
+
+## 🛒 خریدار | Buyer
+
+خریدار می‌تواند:
+
+- محصولات را جستجو کند.
+- فروشندگان را مشاهده کند.
+- درخواست خرید ثبت کند.
+- پیشنهاد قیمت دریافت کند.
+- پیشنهادها را مقایسه کند.
+- با فروشندگان گفتگو کند.
+- معاملات خود را مدیریت کند.
+- فروشندگان مورد علاقه را ذخیره کند.
+
+---
+
+## 🏪 فروشنده | Seller
+
+فروشنده می‌تواند:
+
+- فروشگاه اختصاصی ایجاد کند.
+- اطلاعات فروشگاه را مدیریت کند.
+- محصولات ثبت کند.
+- آگهی فروش ایجاد کند.
+- درخواست‌های خرید مرتبط را مشاهده کند.
+- پیشنهاد قیمت ارسال کند.
+- Counter Offer ارسال یا دریافت کند.
+- معاملات را مدیریت کند.
+- مشتریان را مدیریت کند.
+- پیام‌ها را مشاهده کند.
+- آمار و گزارش فروش را بررسی کند.
+
+---
+
+## 🔄 خریدار و فروشنده | Both
+
+ساختار سیستم به شکلی طراحی شده که یک کسب‌وکار می‌تواند همزمان:
+
+- خریدار
+- فروشنده
+
+باشد.
+
+بنابراین یک شرکت برای خرید و فروش نیازی به ساخت دو حساب جداگانه ندارد.
+
+---
+
+# ✨ قابلیت‌های اصلی پروژه
+
+## 🏠 صفحه اصلی
+
+صفحه اصلی Marketplace شامل:
+
+- Hero Slider
+- معرفی سامانه
+- جستجوی محصولات
+- دسته‌بندی محصولات
+- جدیدترین محصولات
+- جدیدترین درخواست‌های خرید
+- بخش ویژه خریداران
+- بخش ویژه فروشندگان
+- معرفی نحوه عملکرد سامانه
+- CTA ثبت درخواست خرید
+- CTA ایجاد فروشگاه
+- Footer
+
+است.
+
+Hero اصلی سایت با استفاده از **Swiper.js** ساخته شده است.
+
+---
+
+# 🔍 جستجو و مشاهده محصولات
+
+مسیر:
+
+```text
+/products
