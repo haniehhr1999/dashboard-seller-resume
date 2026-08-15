@@ -30,16 +30,13 @@ export default function SettingsPage() {
             [CreditCard, "صورتحساب"],
             [Settings, "ترجیحات سیستم"],
           ].map(([Icon, label], index) => {
-            const IconComponent =
-              Icon as typeof User;
+            const IconComponent = Icon as typeof User;
 
             return (
               <button
                 key={label as string}
                 className={`flex items-center gap-2 rounded-xl px-5 py-3 text-sm ${
-                  index === 0
-                    ? "bg-blue-50 text-blue-600"
-                    : "text-slate-500"
+                  index === 0 ? "bg-blue-50 text-blue-600" : "text-slate-500"
                 }`}
               >
                 <IconComponent className="h-4 w-4" />
@@ -54,9 +51,7 @@ export default function SettingsPage() {
         <Panel className="p-5">
           <div className="flex items-center gap-2">
             <User className="h-5 w-5 text-blue-600" />
-            <h3 className="font-bold">
-              اطلاعات حساب کاربری
-            </h3>
+            <h3 className="font-bold">اطلاعات حساب کاربری</h3>
           </div>
 
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
@@ -85,9 +80,7 @@ export default function SettingsPage() {
         <Panel className="p-5">
           <div className="flex items-center gap-2">
             <Lock className="h-5 w-5 text-blue-600" />
-            <h3 className="font-bold">
-              تغییر رمز عبور
-            </h3>
+            <h3 className="font-bold">تغییر رمز عبور</h3>
           </div>
 
           <div className="mt-5 space-y-3">
@@ -116,9 +109,7 @@ export default function SettingsPage() {
         </Panel>
 
         <Panel className="p-5">
-          <h3 className="font-bold">
-            ترجیحات اعلان‌ها
-          </h3>
+          <h3 className="font-bold">ترجیحات اعلان‌ها</h3>
 
           <div className="mt-5 space-y-4">
             {[
@@ -132,9 +123,7 @@ export default function SettingsPage() {
                 key={notification}
                 className="flex items-center justify-between"
               >
-                <span className="text-sm">
-                  {notification}
-                </span>
+                <span className="text-sm">{notification}</span>
 
                 <input
                   type="checkbox"
@@ -147,24 +136,17 @@ export default function SettingsPage() {
         </Panel>
 
         <Panel className="p-5">
-          <h3 className="font-bold">
-            احراز هویت دو مرحله‌ای
-          </h3>
+          <h3 className="font-bold">احراز هویت دو مرحله‌ای</h3>
 
           <p className="mt-3 text-sm leading-7 text-slate-500">
-            فعال‌سازی ورود دو مرحله‌ای باعث افزایش
-            امنیت حساب فروشنده می‌شود.
+            فعال‌سازی ورود دو مرحله‌ای باعث افزایش امنیت حساب فروشنده می‌شود.
           </p>
 
           <div className="mt-5 flex items-center justify-between rounded-xl bg-emerald-50 p-4">
             <div>
-              <p className="font-bold text-emerald-700">
-                Google Authenticator
-              </p>
+              <p className="font-bold text-emerald-700">Google Authenticator</p>
 
-              <p className="mt-1 text-xs text-emerald-600">
-                فعال
-              </p>
+              <p className="mt-1 text-xs text-emerald-600">فعال</p>
             </div>
 
             <input
@@ -176,19 +158,14 @@ export default function SettingsPage() {
         </Panel>
 
         <Panel className="p-5 xl:col-span-2">
-          <h3 className="font-bold text-red-600">
-            منطقه خطر
-          </h3>
+          <h3 className="font-bold text-red-600">منطقه خطر</h3>
 
           <div className="mt-4 flex flex-wrap items-center justify-between gap-4 rounded-xl border border-red-100 bg-red-50 p-4">
             <div>
-              <p className="font-bold text-red-700">
-                حذف دائمی حساب
-              </p>
+              <p className="font-bold text-red-700">حذف دائمی حساب</p>
 
               <p className="mt-1 text-sm text-red-500">
-                تمام اطلاعات و معاملات حساب حذف
-                خواهند شد.
+                تمام اطلاعات و معاملات حساب حذف خواهند شد.
               </p>
             </div>
 
